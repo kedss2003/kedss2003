@@ -106,7 +106,7 @@ async def init_simple_data():
     print("- Operator: op_demo / password123") 
     print("- Manager: manager_demo / password123")
     
-    await client.close()
+    client.close()
 
 if __name__ == "__main__":
     asyncio.run(init_simple_data())
