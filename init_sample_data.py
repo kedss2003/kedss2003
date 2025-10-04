@@ -267,7 +267,8 @@ async def init_sample_data():
             "week_number": current_week,
             "year": current_year,
             "created_at": datetime.now(timezone.utc)
-        }\n        assessments_data.append(assessment)
+        }
+        assessments_data.append(assessment)
     
     await db.assessments.insert_many(assessments_data)
     print("✅ Created sample assessments")
